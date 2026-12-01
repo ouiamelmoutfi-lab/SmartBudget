@@ -1,0 +1,24 @@
+sequenceDiagram
+  actor U as Titulaire
+  participant J as JournalScreen
+  participant R as TransactionRepo
+  participant D as SQLite
+  participant N as NotificationService
+  U->>+J: 1. Valider le formulaire
+  J->>+R: 2. saveEntry(db, saisie)
+  alt Saisie invalide
+    R-->>J: 3. Erreur de validation
+    J-->>U: 4. Afficher message d'erreur
+  else Saisie valide
+    R->>+D: 5. BEGIN + lire budgets avant
+    R->>D: 6. INSERT transactions (centimes)
+    R->>D: 7. Relire budgets + COMMIT
+    D-->>-R: 8. Consommation actualisée
+    R-->>-J: 9. Retourner seuils franchis
+    opt Seuil 80 % ou 100 % franchi
+      J->>+N: 10. sendBudgetAlerts(seuils)
+      deactivate N
+    end
+    J->>D: 11. Relire journal et synthèse
+    J-->>-U: 12. Afficher solde mis à jour
+  end

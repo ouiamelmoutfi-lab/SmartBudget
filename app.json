@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Carnet Budget",
+    "slug": "carnet-budget",
+    "version": "1.0.0",
+    "platforms": ["android", "ios"],
+    "android": { "package": "ma.ens.carnetbudget", "permissions": ["POST_NOTIFICATIONS"] },
+    "ios": {
+      "bundleIdentifier": "ma.ens.carnetbudget",
+      "infoPlist": { "NSFaceIDUsageDescription": "Déverrouiller le carnet financier." }
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-local-authentication",
+      "expo-notifications",
+      "expo-sqlite"
+    ]
+  }
+}

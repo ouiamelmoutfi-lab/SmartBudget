@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="655" viewBox="0 0 985 655">
+  <defs>
+    <marker id="arrow-solid" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#000000" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <rect width="985" height="655" fill="#ffffff"/>
+  <line x1="68" y1="86" x2="68" y2="577" stroke="#000000" stroke-width="1.1" stroke-dasharray="5,5"/>
+  <line x1="250" y1="86" x2="250" y2="577" stroke="#000000" stroke-width="1.1" stroke-dasharray="5,5"/>
+  <line x1="480" y1="86" x2="480" y2="577" stroke="#000000" stroke-width="1.1" stroke-dasharray="5,5"/>
+  <line x1="720" y1="86" x2="720" y2="577" stroke="#000000" stroke-width="1.1" stroke-dasharray="5,5"/>
+  <line x1="905" y1="86" x2="905" y2="577" stroke="#000000" stroke-width="1.1" stroke-dasharray="5,5"/>
+  <rect x="386" y="244" width="386" height="156" fill="none" stroke="#000000" stroke-width="1.2"/>
+  <rect x="400" y="274" width="358" height="68" fill="none" stroke="#000000" stroke-width="1.2"/>
+  <rect x="162" y="466" width="784" height="68" fill="none" stroke="#000000" stroke-width="1.2"/>
+  <rect x="244" y="118" width="12" height="448" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+  <rect x="474" y="148" width="12" height="304" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+  <rect x="714" y="176" width="12" height="246" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+  <rect x="899" y="500" width="12" height="26" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+  <polygon points="386,244 440,244 440,259 432,266 386,266" fill="#efefef" stroke="#000000" stroke-width="1.2"/>
+  <text x="394" y="259" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">loop</text>
+  <rect x="445" y="247" width="272.0" height="15" fill="#ffffff"/>
+  <text x="448" y="259" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.2" fill="#000000">[Pour chaque occurrence due &lt;= date du jour]</text>
+  <polygon points="400,274 445,274 445,289 437,296 400,296" fill="#efefef" stroke="#000000" stroke-width="1.2"/>
+  <text x="408" y="289" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">opt</text>
+  <rect x="450" y="277" width="188.0" height="15" fill="#ffffff"/>
+  <text x="453" y="289" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.2" fill="#000000">[Occurrence absente (unicité)]</text>
+  <polygon points="162,466 207,466 207,481 199,488 162,488" fill="#efefef" stroke="#000000" stroke-width="1.2"/>
+  <text x="170" y="481" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">opt</text>
+  <rect x="212" y="469" width="182.0" height="15" fill="#ffffff"/>
+  <text x="215" y="481" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.2" fill="#000000">[Seuil 80 % ou 100 % franchi]</text>
+  <g stroke="#000000" stroke-width="1.5" fill="#ffffff">
+    <circle cx="68" cy="20.2" r="8.2"/>
+    <line x1="68" y1="28.4" x2="68" y2="49.72"/>
+    <line x1="54.88" y1="34.96" x2="81.12" y2="34.96"/>
+    <line x1="68" y1="49.72" x2="57.34" y2="64.48"/>
+    <line x1="68" y1="49.72" x2="78.66" y2="64.48"/>
+  </g>
+  <text x="68" y="80.48" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#000000">Titulaire</text>
+  <g stroke="#000000" stroke-width="1.5" fill="#ffffff">
+    <circle cx="68" cy="591.2" r="8.2"/>
+    <line x1="68" y1="599.4000000000001" x2="68" y2="620.7200000000001"/>
+    <line x1="54.88" y1="605.96" x2="81.12" y2="605.96"/>
+    <line x1="68" y1="620.7200000000001" x2="57.34" y2="635.4800000000001"/>
+    <line x1="68" y1="620.7200000000001" x2="78.66" y2="635.4800000000001"/>
+  </g>
+  <text x="68" y="651.4800000000001" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#000000">Titulaire</text>
+  <rect x="188.0" y="34" width="124" height="34" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+  <text x="250" y="55" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#000000">OutilsScreen</text>
+  <rect x="188.0" y="591" width="124" height="34" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+  <text x="250" y="612" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#000000">OutilsScreen</text>
+  <rect x="415.8" y="34" width="128.39999999999998" height="34" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+  <text x="480" y="55" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#000000">RecurrenceRepo</text>
+  <rect x="415.8" y="591" width="128.39999999999998" height="34" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+  <text x="480" y="612" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#000000">RecurrenceRepo</text>
+  <rect x="658.0" y="34" width="124" height="34" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+  <text x="720" y="55" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#000000">SQLite</text>
+  <rect x="658.0" y="591" width="124" height="34" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+  <text x="720" y="612" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#000000">SQLite</text>
+  <rect x="821.8" y="34" width="166.4" height="34" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+  <text x="905" y="55" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#000000">NotificationService</text>
+  <rect x="821.8" y="591" width="166.4" height="34" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+  <text x="905" y="612" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#000000">NotificationService</text>
+  <line x1="68" y1="118" x2="243" y2="118" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow-solid)"/>
+  <rect x="78.75" y="101" width="153.5" height="14" fill="#ffffff"/>
+  <text x="155.5" y="112" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#000000">1. Créer règle récurrente</text>
+  <line x1="256" y1="148" x2="473" y2="148" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow-solid)"/>
+  <rect x="278.9" y="131" width="171.20000000000002" height="14" fill="#ffffff"/>
+  <text x="364.5" y="142" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#000000">2. saveRecurrence(db, règle)</text>
+  <line x1="486" y1="178" x2="713" y2="178" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow-solid)"/>
+  <rect x="534.55" y="161" width="129.9" height="14" fill="#ffffff"/>
+  <text x="599.5" y="172" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#000000">3. INSERT recurrences</text>
+  <line x1="256" y1="216" x2="473" y2="216" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow-solid)"/>
+  <rect x="278.9" y="199" width="171.20000000000002" height="14" fill="#ffffff"/>
+  <text x="364.5" y="210" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#000000">4. processDueRecurrences(db)</text>
+  <line x1="486" y1="322" x2="713" y2="322" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow-solid)"/>
+  <rect x="496.2" y="305" width="206.60000000000002" height="14" fill="#ffffff"/>
+  <text x="599.5" y="316" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#000000">5. INSERT transaction (occurrence)</text>
+  <line x1="486" y1="380" x2="713" y2="380" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow-solid)"/>
+  <rect x="505.05" y="363" width="188.9" height="14" fill="#ffffff"/>
+  <text x="599.5" y="374" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#000000">6. UPDATE recurrences.next_date</text>
+  <line x1="714" y1="420" x2="487" y2="420" stroke="#000000" stroke-width="1.25" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="544.4" y="403" width="112.2" height="14" fill="#ffffff"/>
+  <text x="600.5" y="414" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#000000">7. COMMIT atomique</text>
+  <line x1="474" y1="450" x2="257" y2="450" stroke="#000000" stroke-width="1.25" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="279.9" y="433" width="171.20000000000002" height="14" fill="#ffffff"/>
+  <text x="365.5" y="444" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#000000">8. Retourner seuils franchis</text>
+  <line x1="256" y1="508" x2="898" y2="508" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow-solid)"/>
+  <rect x="494.35" y="491" width="165.3" height="14" fill="#ffffff"/>
+  <text x="577.0" y="502" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#000000">9. sendBudgetAlerts(seuils)</text>
+  <line x1="244" y1="562" x2="68" y2="562" stroke="#000000" stroke-width="1.25" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <rect x="73.0" y="545" width="166" height="14" fill="#ffffff"/>
+  <text x="156.0" y="556" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#000000">10. Afficher prochaine échéance</text>
+</svg>

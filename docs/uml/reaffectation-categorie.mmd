@@ -1,0 +1,24 @@
+sequenceDiagram
+  actor U as Titulaire
+  participant C as CategoryModal
+  participant R as CategoryRepo
+  participant D as SQLite
+  participant N as NotificationService
+  U->>+C: 1. Supprimer catégorie (+ cible)
+  C->>+R: 2. deleteCategory(id, cibleId)
+  R->>+D: 3. Vérifier références et conflits
+  alt Catégorie utilisée sans remplacement ou conflit budget
+    R-->>C: 4. Rejeter (réaffectation requise)
+    C-->>U: 5. Afficher erreur
+  else Catégorie libre ou remplacement compatible
+    R->>D: 6. BEGIN + UPDATE transactions
+    R->>D: 7. UPDATE recurrences et budgets
+    R->>D: 8. DELETE categories + COMMIT
+    D-->>-R: 9. Budgets destination recalculés
+    R-->>-C: 10. Retourner alertes destination
+    opt Seuil 80 % ou 100 % franchi sur destination
+      C->>+N: 11. sendBudgetAlerts(alertes)
+      deactivate N
+    end
+    C-->>-U: 12. Actualiser la liste
+  end

@@ -1,0 +1,23 @@
+sequenceDiagram
+  actor U as Titulaire
+  participant O as OutilsScreen
+  participant R as RecurrenceRepo
+  participant D as SQLite
+  participant N as NotificationService
+  U->>+O: 1. Créer règle récurrente
+  O->>+R: 2. saveRecurrence(db, règle)
+  R->>+D: 3. INSERT recurrences
+  O->>R: 4. processDueRecurrences(db)
+  loop Pour chaque occurrence due <= date du jour
+    opt Occurrence non enregistrée (unicité)
+      R->>D: 5. INSERT transaction + occurrence_date
+    end
+    R->>D: 6. UPDATE recurrences.next_date
+  end
+  D-->>-R: 7. COMMIT atomique
+  R-->>-O: 8. Retourner seuils franchis
+  opt Seuil 80 % ou 100 % franchi
+    O->>+N: 9. sendBudgetAlerts(seuils)
+    deactivate N
+  end
+  O-->>-U: 10. Afficher prochaine échéance

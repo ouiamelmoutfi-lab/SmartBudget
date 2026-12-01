@@ -1,0 +1,53 @@
+classDiagram
+  class Categorie {
+    -int id
+    -string nom
+    -TypeOperation type
+    -string couleur
+    -string icone
+    +estUtilisee() boolean
+    +reaffecterVers(cible) void
+  }
+  class Transaction {
+    -int id
+    -string libelle
+    -int montantCentimes
+    -TypeOperation type
+    -date dateOperation
+    -string modePaiement
+    -string description
+    -datetime dateCreation
+    +valider() boolean
+    +estDepense() boolean
+  }
+  class Budget {
+    -int id
+    -int montantCentimes
+    -int mois
+    -int annee
+    +calculerConsomme() int
+    +calculerReste() int
+    +estSeuilFranchi(seuil) boolean
+  }
+  class Recurrence {
+    -int id
+    -string libelle
+    -int montantCentimes
+    -TypeOperation type
+    -date premiereDate
+    -Frequence frequence
+    -date prochaineDate
+    +calculerProchaineDate() date
+    +genererOccurrencesDues(ref) int
+  }
+  class Preferences {
+    -int id
+    -string theme
+    -string devise
+    +changerTheme(t) void
+    +changerDevise(d) void
+  }
+  Categorie "1" -- "0..*" Transaction : classe
+  Categorie "0..1" -- "0..*" Budget : délimite
+  Categorie "1" -- "0..*" Recurrence : catégorise
+  Recurrence "0..1" -- "0..*" Transaction : génère

@@ -1,0 +1,24 @@
+%% Diagramme de cas d'utilisation UML — Carnet Budget (source textuelle)
+flowchart LR
+  U((Titulaire du carnet))
+  subgraph CarnetBudget["Carnet Budget"]
+    UC1(["Gérer dépenses et revenus"])
+    UC2(["Consulter et filtrer le journal"])
+    UC3(["Consulter solde et statistiques"])
+    UC4(["Gérer les catégories"])
+    UC5(["Définir les budgets mensuels"])
+    UC6(["Gérer les écritures récurrentes"])
+    UC7(["Exporter (CSV, PDF) et sauvegarder"])
+    UC8(["Configurer thème, devise et sécurité"])
+    SUB1(["Valider et enregistrer (SQLite)"])
+    SUB2(["Notifier dépassement (80 % / 100 %)"])
+    SUB3(["Réaffecter les transactions"])
+    SUB4(["Générer les échéances dues"])
+    SUB5(["Déverrouiller par PIN ou biométrie"])
+  end
+  U --- UC1 & UC2 & UC3 & UC4 & UC5 & UC6 & UC7 & UC8
+  UC1 -. «include» .-> SUB1
+  SUB2 -. «extend» .-> UC1
+  SUB3 -. «extend» .-> UC4
+  UC6 -. «include» .-> SUB4
+  SUB5 -. «extend» .-> UC8
