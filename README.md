@@ -34,26 +34,7 @@ Pour lancer iOS sur macOS : `npm run ios`. Pour démarrer uniquement Metro : `np
 | **Enveloppes** | Budgets mensuels globaux ou par catégorie, barre de progression, consommé, reste disponible et alertes locales au franchissement des seuils de 80 % et 100 %. |
 | **Outils** | Thème clair/sombre, devise d’affichage (`MAD`, `EUR`, `USD`, sans conversion), gestion des catégories (avec réaffectation obligatoire avant suppression), écritures récurrentes, export CSV, rapport financier mensuel PDF en noir et blanc, sauvegarde/restauration JSON et verrouillage local (PIN à 6 chiffres et biométrie). |
 
-## Conception et livrables
 
-- [Rapport technique (7 pages, noir et blanc)](docs/rapport-technique.pdf) et [vidéo de démonstration](livrables/demonstration.mp4).
-- Diagrammes UML 2.x en noir et blanc (`docs/uml/`) :
-  - [Cas d’utilisation](docs/uml/cas-utilisation.svg)
-  - [Diagramme de classes](docs/uml/classes.svg)
-  - [Séquence : saisie d’une dépense et alerte budgétaire](docs/uml/saisie.svg)
-  - [Séquence : suppression et réaffectation d’une catégorie](docs/uml/reaffectation-categorie.svg)
-  - [Séquence : écritures récurrentes](docs/uml/recurrences.svg)
-- [Schéma SQLite](docs/schema.sql), synchronisé avec `src/database/schema.ts`.
-- Captures d’écran : [Synthèse](docs/captures/synthese.png) et [Journal](docs/captures/journal.png).
-
-## Vérifications
-
-```sh
-npm run typecheck
-npm test
-```
-
-Les 10 tests automatisés (`tests/data.test.mjs` et `tests/exports.test.mjs`) contrôlent la persistance SQLite, les clés étrangères composites, les filtres et tris, les calculs statistiques, les seuils budgétaires 80 % / 100 %, la réaffectation atomique des catégories, l’idempotence des récurrences, la sauvegarde/restauration JSON, l’export CSV et la mise en forme noir et blanc du rapport PDF.
 
 ## Organisation du code
 
